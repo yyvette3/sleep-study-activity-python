@@ -7,22 +7,18 @@ def get_student_info():
         print("Please enter valid hours.")
         def analyze_habits(sleep_hours, study_hours, activity_hours):
     feedback = []
-
     if sleep_hours < 7:
         feedback.append("You may need more sleep.")
     else:
         feedback.append("You are getting enough sleep.")
-
     if study_hours < 2:
         feedback.append("Try creating a better study schedule.")
     else:
         feedback.append("Your study time looks good.")
-
     if activity_hours > 8:
         feedback.append("Consider managing your daily activities better.")
     else:
         feedback.append("Your activity schedule looks balanced.")
-
     return feedback
         return None
     return sleep_hours, study_hours, activity_hours
