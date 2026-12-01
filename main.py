@@ -5,7 +5,7 @@ def get_student_info():
     activity_hours = float(input("How many hours do you spend on other activities? "))
     if sleep_hours < 0 or study_hours < 0 or activity_hours < 0:
         print("Please enter valid hours.")
-        def analyze_habits(sleep_hours, study_hours, activity_hours):
+   def analyze_habits(sleep_hours, study_hours, activity_hours):
     feedback = []
     if sleep_hours < 7:
         feedback.append("You may need more sleep.")
@@ -24,5 +24,7 @@ def get_student_info():
     return sleep_hours, study_hours, activity_hours
 # Test Task 1
 student_info = get_student_info()
+if student_info is not None:
+    print("Your information:", student_info)
 if student_info is not None:
     print("Your information:", student_info)
